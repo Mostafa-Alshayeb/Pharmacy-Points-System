@@ -1,0 +1,107 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&family=Roboto+Mono:wght@400;500&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 17%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 17%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 17%;
+    --primary: 196 100% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 196 90% 35%;
+    --secondary-foreground: 0 0% 100%;
+    --tertiary: 170 70% 40%;
+    --tertiary-foreground: 0 0% 100%;
+    --neutral: 0 0% 98%;
+    --neutral-foreground: 0 0% 17%;
+    --success: 158 64% 38%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 52%;
+    --warning-foreground: 0 0% 100%;
+    --muted: 0 0% 95%;
+    --muted-foreground: 0 0% 38%;
+    --accent: 170 70% 40%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 196 100% 45%;
+
+    --radius-lg: 12px;
+    --radius-md: 10px;
+    --radius-sm: 8px;
+  }
+
+  .dark {
+    --background: 240 10% 10%;
+    --foreground: 0 0% 95%;
+    --card: 240 10% 13%;
+    --card-foreground: 0 0% 95%;
+    --popover: 240 10% 13%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 196 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 196 90% 40%;
+    --secondary-foreground: 0 0% 100%;
+    --tertiary: 170 70% 45%;
+    --tertiary-foreground: 0 0% 100%;
+    --neutral: 240 10% 15%;
+    --neutral-foreground: 0 0% 95%;
+    --success: 158 64% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 58%;
+    --warning-foreground: 0 0% 100%;
+    --muted: 240 10% 20%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 170 70% 45%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 65%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 240 10% 25%;
+    --input: 240 10% 25%;
+    --ring: 196 100% 50%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply text-foreground;
+    direction: rtl;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings:
+      "rlig" 1,
+      "calt" 1;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    @apply text-foreground;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 200ms ease-in-out;
+  }
+}
